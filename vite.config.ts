@@ -6,6 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 const preview = process.env.OBLETH_PREVIEW_ORIGIN;
 
 export default defineConfig({
+  base: process.env.GITHUB_PAGES ? "./" : "/",
   plugins: [react(), tailwindcss()],
   server: {
     allowedHosts: preview ? [new URL(preview).hostname] : [],

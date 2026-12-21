@@ -1,32 +1,27 @@
-# React + TypeScript + Vite
+# Warewulf 4 — Takeover Tutorial (glimmer)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Concepts first, then hands-on labs: **Lab A** on a MacBook (Apple Silicon, Lima/UTM),
+**Lab B** on two spare x86_64 PCs, then Warewulf 4 operations, Slurm wiring, and a
+takeover checklist. Includes the Rocky 8 / custom diskful-script divergence at ASU.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Publish to GitHub Pages
+
+1. Push this repo to GitHub.
+2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. Push to `main` (or run the *Deploy to GitHub Pages* workflow manually).
+   The workflow builds with `GITHUB_PAGES=1` so asset paths are relative.
+
+## Lima shared directory
+
+Create `~/warewulf-lab` on the Mac and mount it at `/mnt/lab` in the Lima
+server VM (see lesson *Lab A — Pick your hypervisor*). Keep Containerfiles,
+lab notes and `/etc/warewulf` backups there so they survive VM resets.
+
+Progress is stored in the browser (`localStorage`); nothing leaves the device.
