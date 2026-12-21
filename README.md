@@ -13,10 +13,16 @@ npm run dev
 
 ## Publish to GitHub Pages
 
+One-time setup:
+
 1. Push this repo to GitHub.
 2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Push to `main` (or run the *Deploy to GitHub Pages* workflow manually).
-   The workflow builds with `GITHUB_PAGES=1` so asset paths are relative.
+
+Then every push to `main` runs `.github/workflows/deploy.yml`: a `build` job
+runs `npm ci` and `GITHUB_PAGES=1 npm run build` (relative asset paths, so it
+works at `https://<user>.github.io/<repo>/`), uploads `dist/` as a Pages
+artifact, and a `deploy` job publishes it. You can also trigger it manually
+from the repo's **Actions** tab (*Deploy to GitHub Pages → Run workflow*).
 
 ## Lima shared directory
 
