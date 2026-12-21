@@ -6,7 +6,12 @@ takeover checklist. Includes the Rocky 8 / custom diskful-script divergence at A
 
 ## Run locally
 
+Requires **Node.js 24 LTS** (see `.nvmrc` / `.node-version` and the `engines`
+field in `package.json`). Node 20 is deprecated and no longer supported on
+GitHub Actions — do not use it.
+
 ```bash
+nvm use        # or: fnm use / volta pin — picks Node 24 from .nvmrc
 npm install
 npm run dev
 ```
