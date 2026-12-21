@@ -74,7 +74,7 @@ export default function App() {
       <header className="border-b border-zinc-800 bg-zinc-900/60">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-4 px-4 py-4 sm:px-6">
           <div>
-            <h1 className="text-xl font-bold">Warewulf 4 — Takeover Tutorial <span className="text-emerald-400">· glimmer</span></h1>
+            <h1 className="text-xl font-bold">Warewulf 4</h1>
             <p className="text-sm text-zinc-400">Concepts first, then MacBook VM labs, bare-metal labs, Slurm. Built for Apple Silicon + two spare x86_64 PCs.</p>
           </div>
           <div className="ml-auto w-56">
