@@ -75,7 +75,7 @@ export default function App() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-4 px-4 py-4 sm:px-6">
           <div>
             <h1 className="text-xl font-bold">Warewulf 4</h1>
-            <p className="text-sm text-zinc-400">Concepts first, then MacBook VM labs, bare-metal labs, Slurm. Built for Apple Silicon + two spare x86_64 PCs.</p>
+            <p className="text-sm text-zinc-400">Built around Lima (https://lima-vm.io): concepts first, then a MacBook VM lab, bare-metal labs, Slurm.</p>
           </div>
           <div className="ml-auto w-56">
             <div className="flex justify-between text-xs text-zinc-400"><span>Progress</span><span>{progress}% · {Object.values(done).filter(Boolean).length}/{LESSONS.length}</span></div>
@@ -115,9 +115,8 @@ export default function App() {
               <table className="w-full text-left text-sm">
                 <thead><tr className="border-b border-zinc-800 text-zinc-400"><th className="py-2 pr-4">Option</th><th className="py-2 pr-4">PXE / kernel test?</th><th className="py-2">Use it for</th></tr></thead>
                 <tbody className="divide-y divide-zinc-800">
-                  <tr><td className="py-2 pr-4 font-medium">Lima</td><td className="py-2 pr-4 text-emerald-300">Yes</td><td className="py-2">Scriptable, fast resets, host-dir mount at /mnt/lab</td></tr>
-                  <tr><td className="py-2 pr-4 font-medium">UTM (QEMU)</td><td className="py-2 pr-4 text-emerald-300">Yes</td><td className="py-2">GUI, watch a node boot, shared folders</td></tr>
-                  <tr><td className="py-2 pr-4 font-medium">Tart</td><td className="py-2 pr-4 text-emerald-300">Yes</td><td className="py-2">Scriptable clones, like Lima</td></tr>
+                  <tr><td className="py-2 pr-4 font-medium">Lima</td><td className="py-2 pr-4 text-emerald-300">Yes</td><td className="py-2">This lab: scriptable, fast resets, host-dir mount at /mnt/lab</td></tr>
+                  <tr><td className="py-2 pr-4 font-medium">Tart</td><td className="py-2 pr-4 text-emerald-300">Yes</td><td className="py-2">Scriptable clones, similar to Lima</td></tr>
                   <tr><td className="py-2 pr-4 font-medium">Parallels / VMware Fusion</td><td className="py-2 pr-4 text-emerald-300">Yes</td><td className="py-2">Fastest, paid; nested virt if needed</td></tr>
                   <tr><td className="py-2 pr-4 font-medium">Podman / Colima / OrbStack</td><td className="py-2 pr-4 text-red-300">No — containers</td><td className="py-2">YAML/systemd practice only</td></tr>
                   <tr><td className="py-2 pr-4 font-medium">VirtualBox / Multipass</td><td className="py-2 pr-4 text-red-300">No on Apple Silicon</td><td className="py-2">—</td></tr>

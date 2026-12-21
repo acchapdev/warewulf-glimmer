@@ -1,6 +1,6 @@
 # Warewulf 4 — Takeover Tutorial (glimmer)
 
-Concepts first, then hands-on labs: **Lab A** on a MacBook (Apple Silicon, Lima/UTM),
+Concepts first, then hands-on labs: **Lab A** on a MacBook (Apple Silicon, Lima VMs),
 **Lab B** on two spare x86_64 PCs, then Warewulf 4 operations, Slurm wiring, and a
 takeover checklist. Includes the Rocky 8 / custom diskful-script divergence at ASU.
 
